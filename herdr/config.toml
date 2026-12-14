@@ -13,3 +13,7 @@ split_horizontal = ["prefix+minus", "prefix+backslash"]
 last_pane = "prefix+semicolon"
 previous_workspace = "prefix+("
 next_workspace = "prefix+)"
+resize_pane_left = "prefix+ctrl+h"
+resize_pane_down = "prefix+ctrl+j"
+resize_pane_up = "prefix+ctrl+k"
+resize_pane_right = "prefix+ctrl+l"
