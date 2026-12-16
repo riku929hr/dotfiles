@@ -6,7 +6,7 @@
     "check-format": "stylua --check ."
   },
   "devDependencies": {
-    "@johnnymorganz/stylua-bin": "^2.6.0",
+    "@johnnymorganz/stylua-bin": "^2.7.0",
     "secretlint": "^14.1.0"
   }
 }
