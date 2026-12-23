@@ -7,6 +7,6 @@
   },
   "devDependencies": {
     "@johnnymorganz/stylua-bin": "^2.7.0",
-    "secretlint": "^14.1.0"
+    "secretlint": "^15.1.0"
   }
 }
